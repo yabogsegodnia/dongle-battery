@@ -1,0 +1,5 @@
+# Lets the logged-in user talk to the dongles without root.
+# AULA F75 2.4G receiver (Compx)
+SUBSYSTEM=="hidraw", ATTRS{idVendor}=="3554", ATTRS{idProduct}=="fa09", TAG+="uaccess"
+# Razer Basilisk V3 X HyperSpeed dongle
+SUBSYSTEM=="hidraw", ATTRS{idVendor}=="1532", ATTRS{idProduct}=="00b9", TAG+="uaccess"

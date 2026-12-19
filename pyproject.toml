@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dongle-battery"
+version = "0.1.0"
+description = "Battery levels of 2.4G wireless keyboards and mice on Linux (AULA F75, Razer Basilisk V3 X HyperSpeed)"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.8"
+dependencies = []
+
+[project.scripts]
+dongle-battery = "dongle_battery.__main__:main"
+
+[tool.setuptools]
+packages = ["dongle_battery"]
